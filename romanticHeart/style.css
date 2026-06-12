@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#heart {
+  position: relative;
+  transform: rotateZ(-25deg) rotateX(10deg);
+}
+
+.word {
+  position: absolute;
+  color: #ff4fa3;
+  font-size: 1rem;
+  font-family: 'Arial', sans-serif;
+  text-shadow: 0 0 8px #ff99cc, 0 0 15px #ff4fa3;
+  white-space: nowrap;
+  transition: all 0.5s ease;
+}
